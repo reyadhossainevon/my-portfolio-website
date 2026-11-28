@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('portfolio-theme') === 'light') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><span class="logo-accent">R</span>EYAD</div>
+        <ul class="nav-links">
+
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#thesis-research">Thesis & Research</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#personal">Academic Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark and Light Mode"
+                title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Compact 3-Bar Dropdown Menu System -->
+    <div class="top-down-menu" id="topDownMenu">
+        <!-- Mobile Navigation Links (Active on Mobile / Tablet Screens) -->
+        <div class="mobile-nav-group">
+            <div class="menu-group-label"><i class="fas fa-compass"></i> Navigation</div>
+            <ul class="dropdown-4-list" style="margin-bottom: 8px;">
+                <li><a href="#about" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-user"></i></span><span class="d4-text">About</span></a></li>
+                <li><a href="#education" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-graduation-cap"></i></span><span class="d4-text">Education</span></a></li>
+                <li><a href="#portfolio" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-code"></i></span><span class="d4-text">Projects</span></a></li>
+                <li><a href="#thesis-research" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-book"></i></span><span class="d4-text">Thesis & Research</span></a></li>
+                <li><a href="#certificates" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-certificate"></i></span><span class="d4-text">Certificates</span></a></li>
+                <li><a href="#personal" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-university"></i></span><span class="d4-text">Academic Journey</span></a>
+                </li>
+                <li><a href="#contact" class="dropdown-4-item"><span class="d4-icon"><i
+                                class="fas fa-envelope"></i></span><span class="d4-text">Contact</span></a></li>
+            </ul>
+            <div class="menu-group-label"><i class="fas fa-th-large"></i> Quick Pages</div>
+        </div>
+
+        <!-- 4 Standalone Pages -->
+        <ul class="dropdown-4-list">
+            <li>
+                <a href="personal.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-user-graduate"></i></span>
+                    <span class="d4-text">Personal</span>
+                </a>
+            </li>
+            <li>
+                <a href="all-contact-number.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-phone-alt"></i></span>
+                    <span class="d4-text">All Contact Number</span>
+                </a>
+            </li>
+            <li>
+                <a href="sites.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-globe"></i></span>
+                    <span class="d4-text">Sites</span>
+                </a>
+            </li>
+            <li>
+                <a href="links.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-link"></i></span>
+                    <span class="d4-text">Links</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <img src="images/img.jpg" alt="Profile" class="profile-img">
+        </div>
+        <div class="hero-right">
+            <p class="intro">Hi I'm <span class="typing-container"><span id="typing-text"></span><span
+                        class="cursor"></span></span></p>
+            <h1 class="hero-name">Reyad Hossain</h1>
+            <p class="hero-description">
+                I am a motivated and quick-learning Computer Science student passionate about software engineering, IT
+                support, and practical problem-solving. With hands-on expertise in software troubleshooting, full-stack
+                web development, databases, and network systems, I thrive on resolving complex technical challenges and
+                delivering reliable, user-centric digital solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://drive.google.com/uc?export=download&id=1GJ0WFHT5re0G3iC9YI7L8KWTaRJhZvTv" class="btn"
+                    download="Reyad_Hossain_CV.pdf">Download CV</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/reyad-hossain-evon" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/reyad_hasan_evon94/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/reyad_hasan_evon94" target="_blank" rel="noopener noreferrer"
+                    aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi, I'm Reyad Hossain, a final-year Computer Science and Engineering student at Daffodil
+                        International University. I am passionate about web development and enjoy building modern,
+                        user-friendly applications that solve real-world problems.
+                        <br><br>
+                        My primary focus is front-end development using React.js, Next.js, JavaScript, and Tailwind CSS.
+                        I have developed several personal projects, ranging from agriculture management platforms to
+                        marketplace and alumni networking systems, which have strengthened my skills in responsive
+                        design, component-based architecture, and full-stack development.
+                        <br><br>
+                        Currently, I am expanding my expertise in back-end development with Node.js, Express.js,
+                        MongoDB, and REST APIs while actively honing practical skills in cybersecurity—including
+                        vulnerability assessment and penetration testing (VAPT), ethical hacking, and secure system
+                        architectures. I also
+                        enjoy problem solving and continuously learning new technologies to improve my development
+                        skills.
+                        <br><br>
+                        I am actively seeking internship opportunities where I can contribute, learn from experienced
+                        developers, and grow as a professional software engineer.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="images/imgg.jpg" alt="About Image" class="about-img">
+                </div>
+            </div>
+
+            <!-- Beautiful Categorized Technical Skills Showcase (Under About Bio) -->
+            <div class="skills-showcase-wrapper">
+                <div class="skills-section-header">
+                    <h3 class="skills-main-title"><i class="fas fa-layer-group"></i> Technical Skills & Competencies
+                    </h3>
+                    <p class="skills-main-subtitle">A comprehensive breakdown of my core programming proficiencies,
+                        full-stack technologies, cyber security tools, and developer workflows.</p>
+                </div>
+
+                <div class="skills-categories-grid">
+                    <!-- 1. Programming Languages -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon lang-icon"><i class="fas fa-code"></i></div>
+                            <div>
+                                <h4>Programming Languages</h4>
+                                <span class="skill-cat-count">Core Foundations</span>
+                            </div>
+                        </div>
+                        <div class="skill-pill-list">
+                            <span class="skill-pill"><i class="fas fa-file-code"></i> C</span>
+                            <span class="skill-pill"><i class="fas fa-file-code"></i> C++</span>
+                            <span class="skill-pill"><i class="fab fa-java"></i> Java</span>
+                            <span class="skill-pill"><i class="fab fa-python"></i> Python</span>
+                            <span class="skill-pill"><i class="fab fa-js-square"></i> JavaScript (ES6+)</span>
+                            <span class="skill-pill"><i class="fas fa-terminal"></i> Dart</span>
+                        </div>
+                    </div>
+
+                    <!-- 2. Front-End Development -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon frontend-icon"><i class="fas fa-laptop-code"></i></div>
+                            <div>
+                                <h4>Front-End Development</h4>
+                                <span class="skill-cat-count">Client-Side Architecture</span>
+                            </div>
+                        </div>
+                        <div class="skill-pill-list">
+                            <span class="skill-pill"><i class="fab fa-react"></i> React.js</span>
+                            <span class="skill-pill"><i class="fas fa-bolt"></i> Next.js</span>
+                            <span class="skill-pill"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="skill-pill"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                            <span class="skill-pill"><i class="fab fa-js"></i> JavaScript (ES6+)</span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Back-End Development -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon backend-icon"><i class="fas fa-server"></i></div>
+                            <div>
+                                <h4>Back-End Development</h4>
+                                <span class="skill-cat-count">Server & Database</span>
+                            </div>
+                        </div>
+                        <div class="skill-pill-list">
+                            <span class="skill-pill"><i class="fab fa-node-js"></i> Node.js</span>
+                            <span class="skill-pill"><i class="fas fa-cubes"></i> Express.js</span>
+                            <span class="skill-pill"><i class="fas fa-network-wired"></i> REST APIs</span>
+                            <span class="skill-pill"><i class="fas fa-database"></i> MongoDB</span>
+                            <span class="skill-pill"><i class="fas fa-leaf"></i> Mongoose</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Cyber Security & VAPT -->
+                    <div class="skill-category-card security-focus-card">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon security-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <h4>Cyber Security & VAPT</h4>
+                                <span class="skill-cat-count">Offensive & Defensive Security</span>
+                            </div>
+                        </div>
+                        <div class="skill-pill-list">
+                            <span class="skill-pill"><i class="fas fa-shield-alt"></i> VAPT & Pentesting</span>
+                            <span class="skill-pill"><i class="fas fa-spider"></i> Burp Suite</span>
+                            <span class="skill-pill"><i class="fas fa-list-check"></i> OWASP Top 10</span>
+                            <span class="skill-pill"><i class="fas fa-syringe"></i> SQL Injection (SQLi)</span>
+                            <span class="skill-pill"><i class="fas fa-code"></i> XSS (Cross-Site Scripting)</span>
+                            <span class="skill-pill"><i class="fas fa-user-shield"></i> CSRF Testing</span>
+                            <span class="skill-pill"><i class="fas fa-file-code"></i> LFI & Web Shells</span>
+                            <span class="skill-pill"><i class="fas fa-search"></i> Recon & OSINT</span>
+                            <span class="skill-pill"><i class="fas fa-crosshairs"></i> Nessus & Acunetix</span>
+                            <span class="skill-pill"><i class="fab fa-linux"></i> Linux CLI</span>
+                            <span class="skill-pill"><i class="fas fa-bug"></i> Bug Bounty (Bugcrowd)</span>
+                            <span class="skill-pill"><i class="fab fa-wordpress"></i> WordPress Exploitation</span>
+                            <span class="skill-pill"><i class="fas fa-network-wired"></i> Network Pentest</span>
+                            <span class="skill-pill"><i class="fas fa-key"></i> Cryptography Basics</span>
+                            <span class="skill-pill"><i class="fas fa-fire"></i> WAF Analysis</span>
+                        </div>
+                    </div>
+
+                    <!-- 5. Tools & Technologies -->
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon tools-icon"><i class="fas fa-tools"></i></div>
+                            <div>
+                                <h4>Tools & Technologies</h4>
+                                <span class="skill-cat-count">DevOps, Mobile & Design</span>
+                            </div>
+                        </div>
+                        <div class="skill-pill-list">
+                            <span class="skill-pill"><i class="fab fa-git-alt"></i> Git</span>
+                            <span class="skill-pill"><i class="fab fa-github"></i> GitHub</span>
+                            <span class="skill-pill"><i class="fas fa-code-branch"></i> VS Code</span>
+                            <span class="skill-pill"><i class="fas fa-cloud-upload-alt"></i> Netlify</span>
+                            <span class="skill-pill"><i class="fas fa-fire-alt"></i> Firebase</span>
+                            <span class="skill-pill"><i class="fas fa-mobile-alt"></i> Flutter</span>
+                            <span class="skill-pill"><i class="fas fa-terminal"></i> Dart</span>
+                            <span class="skill-pill"><i class="fab fa-figma"></i> Figma</span>
+                            <span class="skill-pill"><i class="fab fa-aws"></i> AWS Cloud Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION (Professional Vertical Timeline: B.Sc. -> HSC -> SSC) -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle centered"
+                style="text-align: center; margin: 0 auto 45px auto; max-width: 780px;">
+                My academic credentials, degree qualifications, and educational milestones.
+            </p>
+
+            <div class="education-timeline-wrapper">
+                <!-- Milestone 1: B.Sc. in CSE (1st / Top) -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-card current-education">
+                        <div class="timeline-card-header">
+                            <div>
+                                <span class="timeline-level-badge">Undergraduate Degree</span>
+                                <h3 class="timeline-degree">B.Sc. in Computer Science & Engineering</h3>
+                                <h4 class="timeline-institution"><i class="fas fa-university"></i> Daffodil
+                                    International University</h4>
+                            </div>
+                            <div class="timeline-meta-box">
+                                <span class="timeline-date-pill"><i class="far fa-calendar-alt"></i> 2023 &ndash;
+                                    Present (Final 10th Semester)</span>
+                                <span class="timeline-gpa-badge"><i class="fas fa-star"></i> CGPA: 3.31 / 4.00</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Final-year CSE student focused on Web Development, Software Engineering, Database
+                                Systems, Computer Networks, and Problem Solving. Completed undergraduate thesis on Cyber
+                                Security Basics and currently conducting research on algorithmic recommendation filter
+                                bubbles in food delivery platforms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 2: HSC (2nd / Middle) -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <div>
+                                <span class="timeline-level-badge">Higher Secondary</span>
+                                <h3 class="timeline-degree">Higher Secondary Certificate (HSC)</h3>
+                                <h4 class="timeline-institution"><i class="fas fa-landmark"></i> Govt. Rajendra College,
+                                    Faridpur</h4>
+                            </div>
+                            <div class="timeline-meta-box">
+                                <span class="timeline-date-pill"><i class="far fa-calendar-alt"></i> 2018 &ndash;
+                                    2020</span>
+                                <span class="timeline-gpa-badge perfect-score"><i class="fas fa-medal"></i> GPA: 5.00 /
+                                    5.00</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Completed Higher Secondary Education under the Science group with top academic honors
+                                (GPA 5.00/5.00). Cultivated strong analytical logic and foundations in Higher
+                                Mathematics, Physics, Chemistry, and ICT.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 3: SSC (3rd / Bottom) -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <div>
+                                <span class="timeline-level-badge">Secondary School</span>
+                                <h3 class="timeline-degree">Secondary School Certificate (SSC)</h3>
+                                <h4 class="timeline-institution"><i class="fas fa-building"></i> Kumarkhali MN Pilot
+                                    High School</h4>
+                            </div>
+                            <div class="timeline-meta-box">
+                                <span class="timeline-date-pill"><i class="far fa-calendar-alt"></i> 2016 &ndash;
+                                    2018</span>
+                                <span class="timeline-gpa-badge perfect-score"><i class="fas fa-medal"></i> GPA: 5.00 /
+                                    5.00</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="timeline-desc">
+                                Completed Secondary School Certificate examination under the Science group with the
+                                highest distinction (GPA 5.00/5.00). Built solid fundamentals in general sciences,
+                                mathematics, and logical reasoning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION (Positioned BELOW Education) -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/customer-support.png" alt="Project 1">
+                        <div class="portfolio-overlay">
+                            <h3>Support Customer</h3>
+                            <a href="https://support-customer.netlify.app/" class="btn" target="_blank"
+                                rel="noopener noreferrer">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/farm.png" alt="Project 2">
+                        <div class="portfolio-overlay">
+                            <h3>Farm Xpert</h3>
+                            <a href="https://farm-xpert.netlify.app/" class="btn" target="_blank"
+                                rel="noopener noreferrer">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/portfolio.png" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <h3>My Portfolio Website</h3>
+                            <a href="https://my-portfolio-website.netlify.app/" class="btn" target="_blank"
+                                rel="noopener noreferrer">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/my-heros-app.png" alt="Project 4">
+                        <div class="portfolio-overlay">
+                            <h3>My Heros App</h3>
+                            <a href="https://my-heros-apps.netlify.app/" class="btn" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/green-nest.png" alt="Project 5">
+                        <div class="portfolio-overlay">
+                            <h3>Green Nest</h3>
+                            <a href="https://green-nests.netlify.app/" class="btn" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/green.png" alt="Project 6">
+                        <div class="portfolio-overlay">
+                            <h3>Green Thumb</h3>
+                            <a href="https://thriving-kelpie-6f62eb.netlify.app/" class="btn" target="_blank">View
+                                Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Show More Projects Route Button -->
+            <div class="portfolio-more-container">
+                <a href="projects.html" class="btn-show-more">
+                    <span>Show More Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <span class="show-more-sub">Explore detailed live showcases & architecture for all 6 projects
+                    &rarr;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- THESIS & RESEARCH SECTION (Added on top beside Certificate section) -->
+    <section id="thesis-research" class="section">
+        <div class="container">
+            <div class="section-header-row">
+                <div>
+                    <h2 class="section-title">Thesis & Research</h2>
+                    <p class="section-subtitle">
+                        Completed undergraduate thesis on Cyber Security Basics and active empirical research exploring
+                        algorithmic filter bubbles in food delivery platforms.
+                    </p>
+                </div>
+                <a href="thesis-research.html" class="btn-outline">
+                    <i class="fas fa-file-pdf"></i> All Thesis Papers & Research Archive &rarr;
+                </a>
+            </div>
+
+            <!-- Paper 1: Completed Undergraduate Final Thesis -->
+            <div class="thesis-featured-card" style="margin-bottom: 35px;">
+                <div class="thesis-badge-row">
+                    <span class="thesis-tag"><i class="fas fa-graduation-cap"></i> Undergraduate Final Thesis</span>
+                    <span class="thesis-status completed"><i class="fas fa-check-circle"></i> Completed &bull; Final
+                        Defense</span>
+                    <span class="thesis-year">Daffodil International University (2026)</span>
+                </div>
+                <h3 class="thesis-card-title">
+                    Cyber Security Basics: Threat Landscape, Vulnerability Assessment, and Modern Defense Mechanisms
+                </h3>
+                <p class="thesis-meta">
+                    <strong>Author:</strong> Reyad Hossain &bull; <strong>Department:</strong> Department of Computer
+                    Science and Engineering, DIU &bull; <strong>Domain:</strong> Cyber Security, Network Defense &
+                    Information Assurance
+                </p>
+                <div class="thesis-abstract">
+                    <strong>Abstract:</strong> A comprehensive academic study of foundational cyber security principles,
+                    analyzing pervasive attack vectors (XSS, SQLi, BOLA, credential exploitation, network
+                    eavesdropping), vulnerability assessment methodologies, baseline security hygiene, and multi-layered
+                    defenses encompassing cryptographic standards (AES, RSA), MFA, and access control policies.
+                </div>
+                <div class="thesis-tags">
+                    <span class="skill-tag">Cyber Security Basics</span>
+                    <span class="skill-tag">Network Defense</span>
+                    <span class="skill-tag">Vulnerability Assessment</span>
+                    <span class="skill-tag">Threat Mitigation</span>
+                    <span class="skill-tag">Information Assurance</span>
+                    <span class="skill-tag">Access Control</span>
+                    <span class="skill-tag">Cryptography Fundamentals</span>
+                </div>
+                <div class="thesis-actions">
+                    <a href="thesis-research.html#thesis-paper" class="btn"><i class="fas fa-book-reader"></i> View Full
+                        Thesis Paper</a>
+                    <a href="https://drive.google.com/file/d/1ZTNsOiNzxL7xdv3LslZv70i5iJ9tXowZ/view?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i
+                            class="fas fa-file-pdf"></i> Download Paper / Manuscript</a>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary"><i class="fab fa-github"></i> Research Repository</a>
+                </div>
+            </div>
+
+            <!-- Paper 2: Active / Running Research Paper -->
+            <div class="thesis-featured-card"
+                style="border-color: rgba(255, 171, 0, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 171, 0, 0.08);">
+                <div class="thesis-badge-row">
+                    <span class="thesis-tag"
+                        style="background: rgba(255, 171, 0, 0.15); color: #ffab00; border-color: rgba(255, 171, 0, 0.35);"><i
+                            class="fas fa-flask"></i> Ongoing Empirical Research</span>
+                    <span class="thesis-status running"><span class="pulse-dot"></span> Running / Work in
+                        Progress</span>
+                    <span class="thesis-year">Active Study (2026)</span>
+                </div>
+                <h3 class="thesis-card-title">
+                    The Filter Bubble of Food: How Food Delivery Apps’ Algorithms Limit Culinary Diversity Among Regular
+                    Users
+                </h3>
+                <p class="thesis-meta">
+                    <strong>Lead Researcher:</strong> Reyad Hossain &bull; <strong>Department:</strong> Department of
+                    Computer Science and Engineering, DIU &bull; <strong>Domain:</strong> Recommendation Systems,
+                    Algorithmic Bias, Consumer Behavior & HCI
+                </p>
+                <div class="thesis-abstract" style="border-left-color: #ffab00;">
+                    <strong>Abstract:</strong> Investigating how hyper-personalized recommendation algorithms in food
+                    delivery platforms (Foodpanda, Uber Eats, DoorDash) trap consumers within a "Culinary Filter
+                    Bubble." This ongoing study combines automated persona audits and behavioral surveys to quantify
+                    dietary homogenization via a novel Culinary Diversity Index (CDI) and formulate
+                    serendipity-preserving recommendation heuristics.
+                </div>
+                <div class="thesis-tags">
+                    <span class="skill-tag">Filter Bubble</span>
+                    <span class="skill-tag">Food Delivery Algorithms</span>
+                    <span class="skill-tag">Recommendation Systems</span>
+                    <span class="skill-tag">Culinary Diversity</span>
+                    <span class="skill-tag">Algorithmic Bias</span>
+                    <span class="skill-tag">HCI</span>
+                    <span class="skill-tag">Data Science</span>
+                </div>
+                <div class="thesis-actions">
+                    <a href="thesis-research.html#research-paper" class="btn"
+                        style="background: linear-gradient(135deg, #ff9800, #f57c00); border:none;"><i
+                            class="fas fa-microscope"></i> View Ongoing Research Details</a>
+                    <a href="https://drive.google.com/file/d/1ZTNsOiNzxL7xdv3LslZv70i5iJ9tXowZ/view?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i
+                            class="fas fa-file-alt"></i> Research Proposal / Overview</a>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary"><i class="fab fa-github"></i> Auditing Pipeline</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications & Workshops</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/research.png" alt="3-Days Research Workshop">
+                        <div class="portfolio-overlay">
+                            <h3>3-Days Research Workshop: From Zero to First Idea</h3>
+                            <p class="issuer">Daffodil International University</p>
+                            <a href="https://drive.google.com/file/d/1ZTNsOiNzxL7xdv3LslZv70i5iJ9tXowZ/view?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/aws.png" alt="AWS Academy Cloud Foundations">
+                        <div class="portfolio-overlay">
+                            <h3>AWS Academy Cloud Foundations</h3>
+                            <p class="issuer">AWS Academy</p>
+                            <a href="https://drive.google.com/file/d/1OoEBP5s_yEnd4PoGtQGaSFLowwiKqMiM/view?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/cyber.png" alt="Web Security">
+                        <div class="portfolio-overlay">
+                            <h3>Cyber Security Arena – Web Security</h3>
+                            <p class="issuer">Cyber Security Arena</p>
+                            <a href="https://drive.google.com/file/d/1ocOm90gqJYYMQJ3b3U1fmWocFxZ2vZla/view?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/flutter.png" alt="Flutter Launchpad">
+                        <div class="portfolio-overlay">
+                            <h3>Flutter Launchpad with Dart Programming</h3>
+                            <p class="issuer">DevSkill / Industry Credential</p>
+                            <a href="https://drive.google.com/file/d/1pJtUBEQ3g6fKH4T8pZohHrpo1rB7XHn6/view?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/stress.png" alt="Stress Management">
+                        <div class="portfolio-overlay">
+                            <h3>Stress Management: Techniques for a Balanced Life</h3>
+                            <p class="issuer">Go-Edu Platform</p>
+                            <a href="https://drive.google.com/drive/folders/17yhFNsfoy1JrTEz7IIBUpNnc032XewdB?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Folder</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/parenting.png" alt="Parenting with Purpose">
+                        <div class="portfolio-overlay">
+                            <h3>Parenting with Purpose: Nurturing Relationships</h3>
+                            <p class="issuer">Go-Edu Platform</p>
+                            <a href="https://drive.google.com/drive/folders/17yhFNsfoy1JrTEz7IIBUpNnc032XewdB?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Folder</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/self-steam.png" alt="Self-Esteem & Be You">
+                        <div class="portfolio-overlay">
+                            <h3>Self-Esteem & Be You</h3>
+                            <p class="issuer">Go-Edu Platform</p>
+                            <a href="https://drive.google.com/drive/folders/17yhFNsfoy1JrTEz7IIBUpNnc032XewdB?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Folder</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/etiquitte.png" alt="Basic Etiquette">
+                        <div class="portfolio-overlay">
+                            <h3>Basic Etiquette for Better Personality</h3>
+                            <p class="issuer">Go-Edu Platform</p>
+                            <a href="https://drive.google.com/drive/folders/17yhFNsfoy1JrTEz7IIBUpNnc032XewdB?usp=drive_link"
+                                class="btn" target="_blank" rel="noopener noreferrer">View Folder</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WELL-FURNISHED ACADEMIC SEMESTERS HUB -->
+    <section id="personal" class="section">
+        <div class="container">
+            <h2 class="section-title">Academic Journey</h2>
+            <p class="section-subtitle centered"
+                style="text-align: center; margin: 0 auto 40px auto; max-width: 780px;">
+                A semester-by-semester timeline of my coursework, presentations, and resources at Daffodil International
+                University, featuring specialized Software Development curriculum in the 9th and 10th semesters.
+            </p>
+
+            <div class="semester-grid">
+                <!-- 1st Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">1st Semester</div>
+                    <h3>C Programming and Fundamental Knowledge</h3>
+                    <p>Building a strong programming foundation with structured programming concepts, computing logic,
+                        and core mathematical principles.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 2nd Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">2nd Semester</div>
+                    <h3>Data Structure</h3>
+                    <p>Mastering fundamental data management techniques including arrays, linked lists, stacks, queues,
+                        and tree structures to optimize code efficiency.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 3rd Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">3rd Semester</div>
+                    <h3>Algorithm</h3>
+                    <p>Analyzing and implementing complex problem-solving strategies, sorting algorithms, graph
+                        theories, and computational efficiency analysis.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 4th Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">4th Semester</div>
+                    <h3>Object Oriented Programming</h3>
+                    <p>Developing scalable systems utilizing modular principles such as inheritance, polymorphism,
+                        encapsulation, and abstraction using enterprise languages.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 5th Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">5th Semester</div>
+                    <h3>Database and Computer Networks</h3>
+                    <p>Designing structured relational database systems using SQL while learning networking protocols,
+                        architectures, and data transmission models.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 6th Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">6th Semester</div>
+                    <h3>Compiler Design and Architecture</h3>
+                    <p>Studying the mechanics of lexical analysis, parsing, code generation, hardware abstraction
+                        levels, and pipeline organization.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 7th Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">7th Semester</div>
+                    <h3>AI and Operating System</h3>
+                    <p>Exploring intelligent rational agents, process scheduling algorithms, memory management
+                        environments, and automated data problem-solving.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 8th Semester -->
+                <div class="semester-card">
+                    <div class="semester-badge">8th Semester</div>
+                    <h3>Computer Graphics and Animation and Instrumentation Control</h3>
+                    <p>Developing 2D automated visual simulations using OpenGL algorithms, paired with electronic
+                        feedback systems, measurement tools, and automation controllers.</p>
+                    <div class="semester-links">
+                        <a href="#" class="sem-link"><i class="fas fa-book"></i> Courses</a>
+                        <a href="#" class="sem-link"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="#" class="sem-link"><i class="fas fa-tasks"></i> Assignments</a>
+                        <a href="#" class="sem-link"><i class="fas fa-code"></i> Codes</a>
+                        <a href="#" class="sem-link"><i class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 9th Semester (Specialization: Software Development) -->
+                <div class="semester-card specialization-card">
+                    <div class="sem-badges-wrapper">
+                        <span class="semester-badge">9th Semester</span>
+                        <span class="specialization-tag"><i class="fas fa-layer-group"></i> Specialization Course</span>
+                    </div>
+                    <h3>Software Development: UI/UX Design, Software Quality Assurance, Engineering Economics</h3>
+                    <p><strong>Software Development Specialization Course:</strong> Advanced curriculum specifically
+                        focused on user interface and experience (UI/UX) design, software quality assurance (SQA)
+                        testing standards, and engineering economic analysis.</p>
+                    <div class="semester-links">
+                        <a href="https://drive.google.com/drive/folders/1_y_coh2H2WsP-bpGArldZ_ySmXoRuuCR?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-book"></i>
+                            Courses</a>
+                        <a href="https://drive.google.com/drive/folders/1fXSI_kqUjeJGvRaMdrcUTr9pj5ykAfl_?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i
+                                class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="https://drive.google.com/drive/folders/1p80xk34TtMf8WBAhChRDP-O0pn9BroBZ?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-tasks"></i>
+                            Assignments</a>
+                        <a href="https://drive.google.com/drive/folders/1qP4JSbUL9h0aZe_N-Q5fy_xyscSuQrLm?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-code"></i>
+                            Codes</a>
+                        <a href="https://drive.google.com/drive/folders/1hYIXsD1ICROMJaCyU17o0AKDSwmsCCVf?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i
+                                class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+
+                <!-- 10th Semester (Current / Final • Specialization: Software Development) -->
+                <div class="semester-card current-sem specialization-card">
+                    <div class="sem-badges-wrapper">
+                        <span class="semester-badge active-badge">10th Semester (Current &bull; Final)</span>
+                        <span class="specialization-tag active-spec"><i class="fas fa-layer-group"></i> Specialization
+                            Course</span>
+                    </div>
+                    <h3>Software Development: Web Computing, Software Architecture</h3>
+                    <p><strong>Software Development Specialization Course:</strong> Final-semester specialized
+                        engineering curriculum mastering enterprise software architectures, microservices, system design
+                        patterns, and scalable cloud-native web computing.</p>
+                    <div class="semester-links">
+                        <a href="https://drive.google.com/drive/folders/1_y_coh2H2WsP-bpGArldZ_ySmXoRuuCR?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-book"></i>
+                            Courses</a>
+                        <a href="https://drive.google.com/drive/folders/1fXSI_kqUjeJGvRaMdrcUTr9pj5ykAfl_?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i
+                                class="fas fa-file-powerpoint"></i> Slides</a>
+                        <a href="https://drive.google.com/drive/folders/1p80xk34TtMf8WBAhChRDP-O0pn9BroBZ?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-tasks"></i>
+                            Assignments</a>
+                        <a href="https://drive.google.com/drive/folders/1qP4JSbUL9h0aZe_N-Q5fy_xyscSuQrLm?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i class="fas fa-code"></i>
+                            Codes</a>
+                        <a href="https://drive.google.com/drive/folders/1hYIXsD1ICROMJaCyU17o0AKDSwmsCCVf?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="sem-link"><i
+                                class="fas fa-sticky-note"></i> Notes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:reyadhasan266@gmail.com"
+                                style="color:inherit; text-decoration:none;">reyadhasan266@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+88 01883914087</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Block-H, Mirpur-2, Dhaka</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Available: Thursday-Friday</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal 1: Services & Expertise -->
+    <div class="modal-overlay" id="servicesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-cubes"></i> Services & Specializations</h3>
+                <button class="modal-close-btn" data-close="servicesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="services-modal-grid">
+                    <div class="service-modal-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>Front-End Development</h4>
+                        <p>Specialized in crafting pixel-perfect, accessible, and ultra-fast user interfaces using
+                            React.js, Next.js, JavaScript (ES6+), and Tailwind CSS.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-server"></i>
+                        <h4>Back-End & API Engineering</h4>
+                        <p>Architecting secure, scalable RESTful APIs with Node.js, Express.js, MongoDB / Mongoose,
+                            MySQL, and JWT authentication pipelines.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Mobile App Development</h4>
+                        <p>Building cross-platform iOS and Android mobile solutions leveraging Flutter and Dart with
+                            intuitive UI state management and backend integration.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-brain"></i>
+                        <h4>AI & Automation Solutions</h4>
+                        <p>Implementing smart workflow automations, computer vision classification models, LLM API
+                            integrations, and developer productivity tools.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Tech Articles & Notes -->
+    <div class="modal-overlay" id="articlesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-newspaper"></i> Tech Articles & Engineering Notes</h3>
+                <button class="modal-close-btn" data-close="articlesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="article-modal-item">
+                    <div>
+                        <h4>Optimizing Next.js Applications for Core Web Vitals in 2026</h4>
+                        <p>A breakdown of Server Components, dynamic image loading, and aggressive bundle splitting for
+                            sub-second page loads.</p>
+                    </div>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" class="btn btn-secondary"><i
+                            class="fas fa-external-link-alt"></i> Read</a>
+                </div>
+                <div class="article-modal-item">
+                    <div>
+                        <h4>Edge Computer Vision: Deploying Lightweight CNNs on Low-Cost Hardware</h4>
+                        <p>Practical notes on model quantization, pruning, and inference optimizations for real-time
+                            agricultural disease detection.</p>
+                    </div>
+                    <a href="thesis-research.html" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i>
+                        Read</a>
+                </div>
+                <div class="article-modal-item">
+                    <div>
+                        <h4>Securing MongoDB & Express APIs: Top 5 Mistakes and How to Avoid Them</h4>
+                        <p>Essential defense patterns against NoSQL injection, Broken Object Level Authorization, and
+                            sensitive token exposure.</p>
+                    </div>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" class="btn btn-secondary"><i
+                            class="fas fa-external-link-alt"></i> Read</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Testimonials & Recommendations -->
+    <div class="modal-overlay" id="testimonialsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-comment-dots"></i> Recommendations & Academic Endorsements</h3>
+                <button class="modal-close-btn" data-close="testimonialsModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="testimonial-modal-item">
+                    <p>"Reyad is a dedicated and proactive developer with sharp problem-solving instincts. His ability
+                        to bridge front-end user experience with solid back-end architecture made him an exceptional
+                        team contributor on university engineering projects."</p>
+                    <div class="testimonial-author">Faculty Member & Project Supervisor</div>
+                    <div class="testimonial-role">Department of CSE, Daffodil International University</div>
+                </div>
+                <div class="testimonial-modal-item">
+                    <p>"Working with Reyad on full-stack web initiatives has been fantastic. He quickly absorbs new
+                        frameworks, writes well-structured code, and always delivers features with high attention to
+                        detail."</p>
+                    <div class="testimonial-author">Academic Peer & Tech Lead</div>
+                    <div class="testimonial-role">Software Engineering Lab Collaborator</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: All Contact Number -->
+    <div class="modal-overlay" id="contactNumbersModal">
+        <div class="modal-content" style="max-width: 480px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-phone-alt"></i> All Contact Numbers</h3>
+                <button class="modal-close-btn" data-close="contactNumbersModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: flex; flex-direction: column; gap: 14px;">
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">Primary Phone Number</div>
+                            <div class="modal-contact-val">+88 01883914087</div>
+                        </div>
+                        <a href="tel:+8801883914087" class="btn" style="padding: 8px 16px; font-size: 13px;"><i
+                                class="fas fa-phone"></i> Call</a>
+                    </div>
+
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">WhatsApp Number</div>
+                            <div class="modal-contact-val whatsapp-val">+88 01883914087</div>
+                        </div>
+                        <a href="https://wa.me/8801883914087" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 13px;"><i
+                                class="fab fa-whatsapp"></i> Chat</a>
+                    </div>
+
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">Email Inbox</div>
+                            <div class="modal-contact-val email-val">reyadhasan266@gmail.com</div>
+                        </div>
+                        <a href="mailto:reyadhasan266@gmail.com" class="btn btn-secondary"
+                            style="padding: 8px 14px; font-size: 13px;"><i class="fas fa-envelope"></i> Email</a>
+                    </div>
+
+                    <div class="modal-contact-row-static">
+                        <div class="modal-contact-meta">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Location:</strong> Block-H, Mirpur-2, Dhaka, Bangladesh</span>
+                        </div>
+                        <div class="modal-contact-meta">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Availability:</strong> Thursday - Friday (Active Support)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Sites -->
+    <div class="modal-overlay" id="sitesModal">
+        <div class="modal-content" style="max-width: 650px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-globe"></i> Sites & Web Applications</h3>
+                <button class="modal-close-btn" data-close="sitesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;">
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Support Customer</h4>
+                        <p class="modal-site-desc">Customer ticketing & inbox platform.</p>
+                        <a href="https://support-customer.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="btn" style="padding: 6px 14px; font-size: 12px;"><i
+                                class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Farm Xpert</h4>
+                        <p class="modal-site-desc">Smart agricultural hub & crop manager.</p>
+                        <a href="https://farm-xpert.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn"
+                            style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit
+                            Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Green Nest</h4>
+                        <p class="modal-site-desc">Eco-commerce plant nursery marketplace.</p>
+                        <a href="https://green-nests.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn"
+                            style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit
+                            Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Green Thumb</h4>
+                        <p class="modal-site-desc">Plant care schedule & community assistant.</p>
+                        <a href="https://thriving-kelpie-6f62eb.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="btn" style="padding: 6px 14px; font-size: 12px;"><i
+                                class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">My Heros App</h4>
+                        <p class="modal-site-desc">Character explorer & combat stat comparison.</p>
+                        <a href="https://my-heros-app.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="btn" style="padding: 6px 14px; font-size: 12px;"><i
+                                class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">All Projects Gallery</h4>
+                        <p class="modal-site-desc">Full catalog of 12+ projects with filters.</p>
+                        <a href="projects.html" class="btn" style="padding: 6px 14px; font-size: 12px;"><i
+                                class="fas fa-layer-group"></i> All Projects &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Links -->
+    <div class="modal-overlay" id="linksModal">
+        <div class="modal-content" style="max-width: 540px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-link"></i> Profiles & Important Links</h3>
+                <button class="modal-close-btn" data-close="linksModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://www.linkedin.com/in/reyad-hossain-evon" target="_blank" rel="noopener noreferrer"
+                        class="special-link">
+                        <div class="link-icon"><i class="fab fa-linkedin"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">LinkedIn Profile</span>
+                            <span class="link-sub">linkedin.com/in/reyad-hossain-evon</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer"
+                        class="special-link">
+                        <div class="link-icon"><i class="fab fa-github"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">GitHub Repositories</span>
+                            <span class="link-sub">github.com/reyadhossainevon</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://drive.google.com/uc?export=download&id=1GJ0WFHT5re0G3iC9YI7L8KWTaRJhZvTv" download
+                        class="special-link">
+                        <div class="link-icon"><i class="fas fa-file-pdf"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Download Resume / CV (PDF)</span>
+                            <span class="link-sub">Google Drive direct download link</span>
+                        </div>
+                        <i class="fas fa-download link-arrow"></i>
+                    </a>
+                    <a href="thesis-research.html" class="special-link">
+                        <div class="link-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Thesis & Research Papers</span>
+                            <span class="link-sub">Undergraduate thesis manuscript & citations</span>
+                        </div>
+                        <i class="fas fa-arrow-right link-arrow"></i>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1_y_coh2H2WsP-bpGArldZ_ySmXoRuuCR?usp=sharing"
+                        target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fas fa-university"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">DIU Academic Materials</span>
+                            <span class="link-sub">Semester course notes, slides & codes</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://www.instagram.com/reyad_hasan_evon94/" target="_blank" rel="noopener noreferrer"
+                        class="special-link">
+                        <div class="link-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Instagram Profile</span>
+                            <span class="link-sub">@reyad_hasan_evon94</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://twitter.com/reyad_hasan_evon94" target="_blank" rel="noopener noreferrer"
+                        class="special-link">
+                        <div class="link-icon"><i class="fab fa-twitter"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Twitter (X) Profile</span>
+                            <span class="link-sub">@reyad_hasan_evon94</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="/js/portfolio-sync.js"></script>
+    <script type="module" src="/js/contact-email.js"></script>
+</body>
+
+</html>

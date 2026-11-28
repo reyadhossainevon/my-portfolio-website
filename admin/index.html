@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Admin Panel | Reyad Portfolio</title>
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <link rel="stylesheet" href="/admin/lamp.css" />
+</head>
+
+<body>
+    <!-- Auth Loading Screen -->
+    <div id="auth-loading" class="auth-loading">
+        <div class="spinner"></div>
+        <p>Checking admin session...</p>
+    </div>
+
+    <!-- Interactive Animated Lamp Login Gate -->
+    <main id="login-view" class="login-wrapper hidden">
+        <div class="lamp-room-glow"></div>
+
+        <div class="lamp-stage">
+            <!-- Cute Pull-Cord Desk Lamp -->
+            <div class="lamp-column">
+                <svg class="lamp-svg" viewBox="0 0 260 360" xmlns="http://www.w3.org/2000/svg"
+                    aria-label="Interactive Lamp">
+                    <defs>
+                        <linearGradient id="lampLightCone" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#ffdf80" stop-opacity="0.42" />
+                            <stop offset="60%" stop-color="#ffcf66" stop-opacity="0.12" />
+                            <stop offset="100%" stop-color="#ffcf66" stop-opacity="0" />
+                        </linearGradient>
+                        <linearGradient id="lampMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#2a3040" />
+                            <stop offset="50%" stop-color="#4b556e" />
+                            <stop offset="100%" stop-color="#232836" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Light Beam Cone -->
+                    <polygon class="lamp-cone" points="64,148 196,148 256,348 4,348" fill="url(#lampLightCone)" />
+
+                    <!-- Lamp Stem & Base -->
+                    <rect x="124" y="148" width="12" height="162" rx="6" fill="url(#lampMetal)" />
+                    <path d="M 74 316 Q 130 296 186 316 L 194 328 Q 130 336 66 328 Z" fill="url(#lampMetal)"
+                        stroke="#3b435a" stroke-width="1.5" />
+                    <ellipse cx="130" cy="332" rx="68" ry="8" fill="rgba(0,0,0,0.45)" />
+
+                    <!-- Inner Bulb -->
+                    <ellipse class="lamp-bulb" cx="130" cy="150" rx="22" ry="9" />
+
+                    <!-- Pull Cord Line & Draggable Handle -->
+                    <line id="cord-line" class="cord-line" x1="168" y1="146" x2="168" y2="216" />
+                    <g id="cord-handle" class="cord-handle" tabindex="0" role="button"
+                        aria-label="Pull cord to toggle lamp">
+                        <circle cx="168" cy="222" r="24" fill="transparent" />
+                        <circle class="cord-bead" cx="168" cy="222" r="8.5" />
+                    </g>
+
+                    <!-- Lamp Shade -->
+                    <g id="lamp-shade">
+                        <path class="lamp-shade-path" d="M 80 64 Q 130 50 180 64 L 204 146 Q 130 160 56 146 Z" />
+                        <ellipse cx="130" cy="60" rx="18" ry="5" fill="#3a4257" />
+
+                        <!-- Sleeping Face (Lamp OFF) -->
+                        <g class="face-off" fill="none" stroke="#9aa4b8" stroke-width="3" stroke-linecap="round">
+                            <path d="M 101 106 Q 111 114 121 106" />
+                            <path d="M 139 106 Q 149 114 159 106" />
+                            <path d="M 124 124 Q 130 128 136 124" stroke-width="2.5" />
+                        </g>
+
+                        <!-- Awake Happy Face (Lamp ON) -->
+                        <g class="face-on">
+                            <circle class="eye-pupil" cx="111" cy="105" r="5" fill="#1e222d" />
+                            <circle cx="109.5" cy="103" r="1.7" fill="#ffffff" />
+                            <circle class="eye-pupil" cx="149" cy="105" r="5" fill="#1e222d" />
+                            <circle cx="147.5" cy="103" r="1.7" fill="#ffffff" />
+                            <ellipse cx="97" cy="116" rx="6.5" ry="3.5" fill="rgba(239, 68, 68, 0.35)" />
+                            <ellipse cx="163" cy="116" rx="6.5" ry="3.5" fill="rgba(239, 68, 68, 0.35)" />
+                            <path d="M 119 120 Q 130 132 141 120" fill="none" stroke="#1e222d" stroke-width="3"
+                                stroke-linecap="round" />
+                        </g>
+                    </g>
+                </svg>
+
+                <div id="lamp-hint" class="lamp-hint">Pull the cord (or click) to turn on</div>
+            </div>
+
+            <!-- Glowing Login Card -->
+            <div class="lamp-form-wrap">
+                <div class="login-card">
+                    <div class="login-brand">
+                        <span class="brand-badge">REYAD</span>
+                        <h1>Admin Login</h1>
+                        <p>Authorized administrator access only</p>
+                    </div>
+
+                    <form id="login-form" class="login-form" autocomplete="on">
+                        <div class="form-group">
+                            <label for="admin-email">Admin Email</label>
+                            <input type="email" id="admin-email" name="email" placeholder="Enter admin email"
+                                required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="admin-password">Password</label>
+                            <div class="password-field">
+                                <input type="password" id="admin-password" name="password" placeholder="Enter password"
+                                    required />
+                                <button type="button" id="toggle-password" class="toggle-pw-btn"
+                                    aria-label="Toggle password visibility">
+                                    Show
+                                </button>
+                            </div>
+                        </div>
+
+                        <p id="login-error" class="error-msg hidden"></p>
+
+                        <button type="submit" id="login-btn" class="btn-primary">
+                            Sign In
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Admin Dashboard (Visible ONLY after single-admin login) -->
+    <div id="dashboard-view" class="dashboard-layout hidden">
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <span class="brand-badge">REYAD</span>
+                <span class="panel-label">ADMIN</span>
+                <button id="close-sidebar" class="mobile-close-btn" aria-label="Close menu">&times;</button>
+            </div>
+
+            <nav id="sidebar-nav" class="sidebar-nav">
+                <button class="nav-item active" data-section="overview">Overview</button>
+                <div class="nav-divider">Portfolio Content</div>
+                <button class="nav-item" data-section="projects">Projects</button>
+                <button class="nav-item" data-section="certificates">Certificates</button>
+                <div class="nav-divider">Quick Pages (Menu)</div>
+                <button class="nav-item" data-section="sites">Sites</button>
+                <button class="nav-item" data-section="links">Important Links</button>
+                <button class="nav-item" data-section="contacts">Contact Numbers</button>
+                <button class="nav-item" data-section="personal">Personal</button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                    View Live Site &#8599;
+                </a>
+                <button id="logout-btn" class="btn-danger">
+                    Logout
+                </button>
+            </div>
+        </aside>
+
+        <div class="main-area">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button id="open-sidebar" class="menu-btn" aria-label="Open menu">&#9776;</button>
+                    <h2 id="page-title">Dashboard Overview</h2>
+                </div>
+                <div class="topbar-right">
+                    <span id="admin-email-badge" class="email-badge"></span>
+                </div>
+            </header>
+
+            <section id="dashboard-content" class="dashboard-content"></section>
+        </div>
+    </div>
+
+    <!-- Add / Edit Modal -->
+    <div id="crud-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="modal-title">Add Item</h3>
+                <button type="button" id="close-modal" class="modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="crud-form" class="modal-body">
+                <div id="modal-fields"></div>
+                <div class="modal-footer">
+                    <button type="button" id="cancel-modal" class="btn-secondary">Cancel</button>
+                    <button type="submit" id="save-modal-btn" class="btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="/admin/lamp.js" defer></script>
+    <script type="module" src="/admin/admin.js"></script>
+</body>
+
+</html>

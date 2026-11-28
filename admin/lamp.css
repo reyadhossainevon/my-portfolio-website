@@ -1,0 +1,245 @@
+/* ==========================================
+   Animated Pull-Cord Lamp Login Theme
+   ========================================== */
+#login-view.login-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 30% 25%, #161b26 0%, #0b0d13 65%, #07080c 100%);
+  transition: background 0.6s ease;
+}
+
+#login-view.lamp-on {
+  background: radial-gradient(circle at 32% 35%, #23221a 0%, #111520 58%, #090b10 100%);
+}
+
+/* Soft ambient room glow when lamp is ON */
+.lamp-room-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 32% 38%,
+    rgba(255, 210, 115, 0.16) 0%,
+    rgba(33, 150, 243, 0.08) 38%,
+    transparent 68%
+  );
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+
+#login-view.lamp-on .lamp-room-glow {
+  opacity: 1;
+}
+
+.lamp-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  padding: 20px 10px;
+}
+
+/* Lamp Column */
+.lamp-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.lamp-svg {
+  width: 260px;
+  height: 360px;
+  overflow: visible;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.55));
+}
+
+.lamp-cone {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+#login-view.lamp-on .lamp-cone {
+  opacity: 1;
+}
+
+.lamp-shade-path {
+  fill: #242938;
+  stroke: #363e54;
+  stroke-width: 2;
+  transition: fill 0.4s ease, stroke 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+
+#login-view.lamp-on .lamp-shade-path {
+  fill: #ffcf66;
+  stroke: #ffe9a8;
+  filter: drop-shadow(0 0 24px rgba(255, 207, 102, 0.55));
+}
+
+.lamp-bulb {
+  fill: #2e3446;
+  transition: fill 0.35s ease, filter 0.35s ease;
+}
+
+#login-view.lamp-on .lamp-bulb {
+  fill: #fff8d6;
+  filter: drop-shadow(0 0 18px rgba(255, 238, 160, 0.95));
+}
+
+/* Lamp Eyes & Smile */
+.face-off {
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.face-on {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+#login-view.lamp-on .face-off {
+  opacity: 0;
+}
+
+#login-view.lamp-on .face-on {
+  opacity: 1;
+}
+
+.eye-pupil {
+  transform-origin: center;
+  animation: lampBlink 4.6s infinite;
+}
+
+@keyframes lampBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.12); }
+}
+
+/* Pull Cord */
+.cord-line {
+  stroke: #8c96ad;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+}
+
+#login-view.lamp-on .cord-line {
+  stroke: #ffd875;
+}
+
+.cord-handle {
+  cursor: grab;
+  touch-action: none;
+}
+
+.cord-handle:active {
+  cursor: grabbing;
+}
+
+.cord-bead {
+  fill: #2196f3;
+  stroke: #90caf9;
+  stroke-width: 2;
+  transition: fill 0.3s ease, filter 0.3s ease;
+}
+
+#login-view.lamp-on .cord-bead {
+  fill: #ffcf66;
+  stroke: #fff3c4;
+  filter: drop-shadow(0 0 10px rgba(255, 207, 102, 0.9));
+}
+
+.lamp-hint {
+  margin-top: 4px;
+  font-size: 0.84rem;
+  color: #8f98ab;
+  letter-spacing: 0.3px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 6px 14px;
+  border-radius: 999px;
+  transition: all 0.35s ease;
+}
+
+#login-view.lamp-on .lamp-hint {
+  color: #ffe299;
+  border-color: rgba(255, 207, 102, 0.35);
+  background: rgba(255, 207, 102, 0.09);
+}
+
+/* Login Card Animation (Dimmed/Hidden when OFF -> Glowing when ON) */
+.lamp-form-wrap {
+  width: 100%;
+  max-width: 410px;
+  opacity: 0;
+  transform: translateY(22px) scale(0.96);
+  pointer-events: none;
+  filter: blur(5px);
+  transition:
+    opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.48s ease;
+}
+
+#login-view.lamp-on .lamp-form-wrap {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+  filter: blur(0);
+}
+
+#login-view .login-card {
+  position: relative;
+  background: rgba(18, 22, 32, 0.92);
+  border: 1px solid rgba(255, 207, 102, 0.28);
+  box-shadow:
+    0 24px 55px rgba(0, 0, 0, 0.6),
+    0 0 36px rgba(255, 207, 102, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+#login-view.lamp-on .brand-badge {
+  color: #ffcf66;
+  text-shadow: 0 0 14px rgba(255, 207, 102, 0.45);
+}
+
+#login-view .form-group input:focus {
+  border-color: #ffcf66;
+  box-shadow: 0 0 0 3px rgba(255, 207, 102, 0.2);
+}
+
+#login-view .login-form .btn-primary {
+  background: linear-gradient(135deg, #2196f3, #1565c0);
+  box-shadow: 0 8px 22px rgba(33, 150, 243, 0.32);
+}
+
+#login-view .login-form .btn-primary:hover {
+  background: linear-gradient(135deg, #ffcf66, #f59e0b);
+  color: #111111;
+  box-shadow: 0 8px 24px rgba(255, 207, 102, 0.38);
+}
+
+/* Mobile Responsive */
+@media (max-width: 780px) {
+  .lamp-stage {
+    flex-direction: column;
+    gap: 18px;
+    padding: 12px 6px 28px;
+  }
+
+  .lamp-svg {
+    width: 210px;
+    height: 290px;
+  }
+
+  .lamp-form-wrap {
+    max-width: 100%;
+  }
+}

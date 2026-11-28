@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis & Research Publications | Reyad Hossain</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        (function() {
+            try {
+                if (localStorage.getItem('portfolio-theme') === 'light') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch(e) {}
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><span class="logo-accent">R</span>EYAD</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#education">Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="thesis-research.html" class="active">Thesis & Research</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#personal">Academic Journey</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark and Light Mode" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Compact 3-Bar Dropdown Menu System -->
+    <div class="top-down-menu" id="topDownMenu">
+        <!-- Mobile Navigation Links (Active on Mobile / Tablet Screens) -->
+        <div class="mobile-nav-group">
+            <div class="menu-group-label"><i class="fas fa-compass"></i> Navigation</div>
+            <ul class="dropdown-4-list" style="margin-bottom: 8px;">
+                <li><a href="index.html#home" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-home"></i></span><span class="d4-text">Home</span></a></li>
+                <li><a href="index.html#about" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-user"></i></span><span class="d4-text">About</span></a></li>
+                <li><a href="index.html#education" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-graduation-cap"></i></span><span class="d4-text">Education</span></a></li>
+                <li><a href="projects.html" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-code"></i></span><span class="d4-text">Projects</span></a></li>
+                <li><a href="thesis-research.html" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-book"></i></span><span class="d4-text">Thesis & Research</span></a></li>
+                <li><a href="index.html#certificates" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-certificate"></i></span><span class="d4-text">Certificates</span></a></li>
+                <li><a href="index.html#personal" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-university"></i></span><span class="d4-text">Academic Journey</span></a></li>
+                <li><a href="index.html#contact" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-envelope"></i></span><span class="d4-text">Contact</span></a></li>
+            </ul>
+            <div class="menu-group-label"><i class="fas fa-th-large"></i> Quick Pages</div>
+        </div>
+
+        <!-- 4 Standalone Pages -->
+        <ul class="dropdown-4-list">
+            <li>
+                <a href="personal.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-user-graduate"></i></span>
+                    <span class="d4-text">Personal</span>
+                </a>
+            </li>
+            <li>
+                <a href="all-contact-number.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-phone-alt"></i></span>
+                    <span class="d4-text">All Contact Number</span>
+                </a>
+            </li>
+            <li>
+                <a href="sites.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-globe"></i></span>
+                    <span class="d4-text">Sites</span>
+                </a>
+            </li>
+            <li>
+                <a href="links.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-link"></i></span>
+                    <span class="d4-text">Links</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Thesis & Research</span>
+            </div>
+            <h1 class="page-title">Thesis & <span>Research Papers</span></h1>
+            <p class="page-subtitle">
+                A dedicated academic publication archive detailing my undergraduate thesis paper, peer-reviewed conference articles, research methodologies, and BibTeX citations.
+            </p>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 30px 20px 80px 20px;">
+
+        <!-- Helpful Guide Box for Reyad -->
+        <div class="author-guide-box">
+            <i class="fas fa-info-circle"></i>
+            <div>
+                <h4>Author Note for Reyad:</h4>
+                <p>
+                    This is your dedicated Thesis and Research file. You can easily add your research papers, upload/link your thesis PDF, update abstracts, or add conference dates directly in this file. BibTeX citations can be copied with one click below.
+                </p>
+            </div>
+        </div>
+
+        <!-- ==========================================================================
+             SECTION 1: COMPLETED UNDERGRADUATE THESIS PAPER
+             ========================================================================== -->
+        <div class="thesis-featured-card" id="thesis-paper" style="margin-bottom: 50px;">
+            <div class="thesis-badge-row">
+                <span class="thesis-tag"><i class="fas fa-graduation-cap"></i> Undergraduate Final Thesis</span>
+                <span class="thesis-status completed"><i class="fas fa-check-circle"></i> Completed &bull; Final Defense</span>
+                <span class="thesis-year">Daffodil International University (2026)</span>
+            </div>
+
+            <h2 class="thesis-card-title" style="font-size: 28px;">
+                Cyber Security Basics: Threat Landscape, Vulnerability Assessment, and Modern Defense Mechanisms
+            </h2>
+
+            <p class="thesis-meta">
+                <strong>Lead Researcher:</strong> Reyad Hossain (ID: 231-05-101-240) &bull; 
+                <strong>Supervised By:</strong> Faculty of Computer Science & Engineering, DIU &bull; 
+                <strong>Department:</strong> Department of Computer Science and Engineering, Daffodil International University
+            </p>
+
+            <div class="thesis-abstract" style="margin: 25px 0;">
+                <h4 style="color:#2196F3; margin-bottom:8px;"><i class="fas fa-align-left"></i> Comprehensive Abstract:</h4>
+                <p>
+                    In an increasingly interconnected digital ecosystem, understanding foundational cyber security principles is vital for mitigating escalating threats and architecting resilient software systems. This thesis provides an in-depth, structured examination of cyber security basics, investigating the complete threat lifecycle and common vulnerability landscapes affecting contemporary web applications, corporate networks, and cloud endpoints.
+                </p>
+                <p style="margin-top: 10px;">
+                    The research analyzes prevalent attack vectors, including social engineering, credential exploitation, network sniffing, Cross-Site Scripting (XSS), SQL Injection, and Broken Object Level Authorization (BOLA). It evaluates practical defensive strategies—encompassing symmetric and asymmetric cryptographic algorithms, Multi-Factor Authentication (MFA), role-based access control (RBAC), and network firewall configurations.
+                </p>
+                <p style="margin-top: 10px;">
+                    Through systematic vulnerability assessment methodologies and defensive testing pipelines, this work establishes an actionable baseline security blueprint. The study demonstrates that adherence to foundational cyber hygiene and secure coding practices significantly diminishes systemic exploitability across modern software infrastructures.
+                </p>
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <h4 class="research-subheading"><i class="fas fa-shield-alt" style="color:#00e676;"></i> Key Research Contributions:</h4>
+                <ul class="research-bullets-list">
+                    <li>Comprehensive categorization and threat modeling of fundamental cyber threat vectors across network and application layers.</li>
+                    <li>Systematic evaluation of defensive countermeasures, including cryptographic standards (AES, RSA), JWT token hygiene, and session security.</li>
+                    <li>Development of practical vulnerability assessment workflows and automated testing heuristics for common OWASP Top 10 vulnerabilities.</li>
+                    <li>Formulation of an accessible baseline security checklist and defensive coding guidelines for developers and institutions.</li>
+                </ul>
+            </div>
+
+            <div class="thesis-tags">
+                <span class="skill-tag">Cyber Security Basics</span>
+                <span class="skill-tag">Network Defense</span>
+                <span class="skill-tag">Vulnerability Assessment</span>
+                <span class="skill-tag">Threat Mitigation</span>
+                <span class="skill-tag">Information Assurance</span>
+                <span class="skill-tag">Access Control</span>
+                <span class="skill-tag">Cryptography Fundamentals</span>
+                <span class="skill-tag">Secure Coding</span>
+            </div>
+
+            <div class="thesis-actions" style="margin-bottom: 25px;">
+                <!-- Links: Replace with your actual Drive / Netlify PDF URLs -->
+                <a href="https://drive.google.com/file/d/1ZTNsOiNzxL7xdv3LslZv70i5iJ9tXowZ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn">
+                    <i class="fas fa-file-pdf"></i> Download Thesis Manuscript (PDF)
+                </a>
+                <a href="https://drive.google.com/drive/folders/1_y_coh2H2WsP-bpGArldZ_ySmXoRuuCR?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fas fa-file-powerpoint"></i> Defense Slides (PPTX)
+                </a>
+                <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fab fa-github"></i> Research Code & Lab Notes
+                </a>
+            </div>
+
+            <!-- BibTeX Citation Box -->
+            <div class="bibtex-container">
+                <div class="bibtex-header">
+                    <span><i class="fas fa-quote-left"></i> BibTeX Citation</span>
+                    <button class="copy-bibtex-btn" data-target="thesis-bibtex">
+                        <i class="fas fa-copy"></i> Copy Citation
+                    </button>
+                </div>
+                <pre class="bibtex-code" id="thesis-bibtex">@mastersthesis{hossain2026cybersecurity,
+  author       = {Reyad Hossain},
+  title        = {Cyber Security Basics: Threat Landscape, Vulnerability Assessment, and Modern Defense Mechanisms},
+  school       = {Daffodil International University},
+  department   = {Department of Computer Science and Engineering},
+  year         = {2026},
+  address      = {Dhaka, Bangladesh},
+  type         = {Undergraduate Final Thesis}
+}</pre>
+            </div>
+        </div>
+
+        <!-- ==========================================================================
+             SECTION 2: RUNNING RESEARCH PAPER (ACTIVE INVESTIGATION)
+             ========================================================================== -->
+        <div class="thesis-featured-card" id="research-paper" style="margin-bottom: 50px; border-color: rgba(255, 171, 0, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 171, 0, 0.08);">
+            <div class="thesis-badge-row">
+                <span class="thesis-tag" style="background: rgba(255, 171, 0, 0.15); color: #ffab00; border-color: rgba(255, 171, 0, 0.35);"><i class="fas fa-flask"></i> Ongoing Empirical Research</span>
+                <span class="thesis-status running"><span class="pulse-dot"></span> Running / Work in Progress</span>
+                <span class="thesis-year">Active Study (2026)</span>
+            </div>
+
+            <h2 class="thesis-card-title" style="font-size: 28px;">
+                The Filter Bubble of Food: How Food Delivery Apps’ Algorithms Limit Culinary Diversity Among Regular Users
+            </h2>
+
+            <p class="thesis-meta">
+                <strong>Lead Researcher:</strong> Reyad Hossain &bull; 
+                <strong>Supervised By:</strong> Faculty of Computer Science & Engineering, DIU &bull; 
+                <strong>Department:</strong> Department of Computer Science and Engineering, Daffodil International University &bull; 
+                <strong>Domain:</strong> Recommendation Systems, Algorithmic Bias, Consumer Behavior & Human-Computer Interaction (HCI)
+            </p>
+
+            <div class="thesis-abstract" style="margin: 25px 0; border-left-color: #ffab00;">
+                <h4 style="color:#ffab00; margin-bottom:8px;"><i class="fas fa-align-left"></i> Research Abstract & Scope:</h4>
+                <p>
+                    Modern on-demand food delivery platforms (such as Foodpanda, Uber Eats, DoorDash, and Deliveroo) employ complex recommendation engines powered by collaborative filtering, past order heuristics, and proximity-biased ranking to optimize order conversion rates. While these systems streamline decision-making, continuous algorithmic hyper-personalization inadvertently constructs a potent <strong>"Culinary Filter Bubble."</strong>
+                </p>
+                <p style="margin-top: 10px;">
+                    Over repeated interaction cycles, these algorithmic feedback loops reinforce narrow dietary habits, systematically narrowing exposed culinary choices and disproportionately favoring dominant commercial fast-food chains over culturally diverse, independent local eateries.
+                </p>
+                <p style="margin-top: 10px;">
+                    This ongoing empirical study audits the exposure mechanisms of leading food delivery algorithms, tracking how recommendation feeds converge over time across distinct consumer personas. By combining automated persona-driven feed scraping with quantitative behavioral surveys, the research introduces a mathematical <strong>Culinary Diversity Index (CDI)</strong> and proposes diversity-preserving recommendation heuristics that balance commercial conversion with culinary discovery.
+                </p>
+            </div>
+
+            <!-- Live Research Milestones Track -->
+            <div style="margin-bottom: 25px;">
+                <h4 class="research-subheading"><i class="fas fa-tasks" style="color:#ffab00;"></i> Active Research Milestones:</h4>
+                <div class="research-milestones-track">
+                    <div class="milestone-step done">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Phase 1: Literature Review</strong>
+                            <div class="milestone-sub-label">Algorithmic bias & filter bubble foundations</div>
+                        </div>
+                    </div>
+                    <div class="milestone-step done">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Phase 2: Audit Framework</strong>
+                            <div class="milestone-sub-label">Persona profiling & scraping methodology</div>
+                        </div>
+                    </div>
+                    <div class="milestone-step active">
+                        <span class="pulse-dot"></span>
+                        <div>
+                            <strong>Phase 3: Data Collection & Analysis</strong>
+                            <div class="milestone-sub-label milestone-current">Running / Active Experimentation</div>
+                        </div>
+                    </div>
+                    <div class="milestone-step upcoming">
+                        <i class="far fa-circle"></i>
+                        <div>
+                            <strong>Phase 4: Manuscript & Peer-Review</strong>
+                            <div class="milestone-sub-label milestone-future">Conference / Journal Submission</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <h4 class="research-subheading"><i class="fas fa-microscope" style="color:#2196F3;"></i> Key Investigation Questions:</h4>
+                <ul class="research-bullets-list">
+                    <li><strong>Algorithmic Convergence Rate:</strong> How rapidly do delivery platform algorithms narrow recommended cuisines after a user exhibits repetitive purchasing patterns?</li>
+                    <li><strong>Culinary Diversity Metric (CDI):</strong> Quantifying the loss of dietary heterogeneity and ethnic variety in recommendation feeds using entropy-based diversity indices.</li>
+                    <li><strong>Platform Bias & Market Visibility:</strong> Measuring whether recommendation algorithms systematically disadvantage independent culinary venues compared to multi-location fast-food brands.</li>
+                    <li><strong>Remediation Framework:</strong> Proposing multi-objective exploration-exploitation algorithms to inject serendipity into food recommendations without harming consumer engagement.</li>
+                </ul>
+            </div>
+
+            <div class="thesis-tags">
+                <span class="skill-tag">Filter Bubble</span>
+                <span class="skill-tag">Food Delivery Algorithms</span>
+                <span class="skill-tag">Recommendation Systems</span>
+                <span class="skill-tag">Culinary Diversity</span>
+                <span class="skill-tag">Algorithmic Bias</span>
+                <span class="skill-tag">Human-Computer Interaction (HCI)</span>
+                <span class="skill-tag">Data Science</span>
+                <span class="skill-tag">Consumer Analytics</span>
+            </div>
+
+            <div class="thesis-actions" style="margin-bottom: 25px;">
+                <a href="https://drive.google.com/file/d/1ZTNsOiNzxL7xdv3LslZv70i5iJ9tXowZ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn" style="background: linear-gradient(135deg, #ff9800, #f57c00); border:none;">
+                    <i class="fas fa-file-alt"></i> Research Proposal & Overview (PDF)
+                </a>
+                <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fab fa-github"></i> Data Auditing Pipeline Repository
+                </a>
+            </div>
+
+            <!-- BibTeX Citation Box -->
+            <div class="bibtex-container">
+                <div class="bibtex-header">
+                    <span><i class="fas fa-quote-left"></i> BibTeX Working Citation (Draft / Pre-print)</span>
+                    <button class="copy-bibtex-btn" data-target="research-bibtex">
+                        <i class="fas fa-copy"></i> Copy Citation
+                    </button>
+                </div>
+                <pre class="bibtex-code" id="research-bibtex">@unpublished{hossain2026foodfilterbubble,
+  author = {Reyad Hossain},
+  title  = {The Filter Bubble of Food: How Food Delivery Apps' Algorithms Limit Culinary Diversity Among Regular Users},
+  school = {Department of Computer Science and Engineering, Daffodil International University},
+  note   = {Ongoing Empirical Research Study (Working Paper in Progress)},
+  year   = {2026}
+}</pre>
+            </div>
+        </div>
+
+        <!-- ==========================================================================
+             SECTION 3: HOW TO ADD NEW PAPERS (COMMENTED TEMPLATE FOR REYAD)
+             ========================================================================== -->
+        <!-- 
+        ============================================================================
+        TO ADD A NEW PAPER: Copy and paste the block below into the research-grid above!
+        ============================================================================
+        <div class="research-card">
+            <div class="research-card-header">
+                <span class="research-type"><i class="fas fa-scroll"></i> Conference / Journal</span>
+                <span class="research-date">YEAR</span>
+            </div>
+            <h4>YOUR PAPER TITLE HERE</h4>
+            <p class="research-venue"><i class="fas fa-map-marker-alt"></i> Conference / Journal Name</p>
+            <p class="research-desc">Write your abstract or summary here.</p>
+            <div class="research-links">
+                <a href="YOUR_PDF_LINK" target="_blank" class="sem-link"><i class="fas fa-file-pdf"></i> Read Paper</a>
+                <a href="YOUR_GITHUB_CODE" target="_blank" class="sem-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+        ============================================================================
+        -->
+
+        <!-- Research Interests & Focus Areas -->
+        <div class="research-interests-card">
+            <h3 class="research-interests-title"><i class="fas fa-microscope" style="color:#2196F3;"></i> Current Research Interests</h3>
+            <div class="research-interest-grid">
+                <div class="research-interest-box amber-edge">
+                    <h4 style="color:#ffab00; margin-bottom:6px;"><i class="fas fa-filter"></i> Algorithmic Fairness & Recommendation Systems</h4>
+                    <p class="research-interest-desc">Auditing culinary filter bubbles, algorithmic bias in on-demand delivery platforms, and serendipity-preserving recommendation models.</p>
+                </div>
+                <div class="research-interest-box green-edge">
+                    <h4 style="color:#00e676; margin-bottom:6px;"><i class="fas fa-shield-alt"></i> Cyber Security & Defense Heuristics</h4>
+                    <p class="research-interest-desc">Foundational vulnerability assessment, network threat mitigation, authentication hygiene, and proactive application security baselines.</p>
+                </div>
+                <div class="research-interest-box">
+                    <h4 style="color:#64b5f6; margin-bottom:6px;"><i class="fas fa-network-wired"></i> Full-Stack & Distributed Web Systems</h4>
+                    <p class="research-interest-desc">Architecting resilient RESTful backends, token security pipelines, and high-performance user interfaces.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="servicesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-cubes"></i> Services & Specializations</h3>
+                <button class="modal-close-btn" data-close="servicesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="services-modal-grid">
+                    <div class="service-modal-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>Front-End Development</h4>
+                        <p>Specialized in crafting pixel-perfect, accessible, and ultra-fast user interfaces using React.js, Next.js, JavaScript (ES6+), and Tailwind CSS.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-server"></i>
+                        <h4>Back-End & API Engineering</h4>
+                        <p>Architecting secure, scalable RESTful APIs with Node.js, Express.js, MongoDB / Mongoose, MySQL, and JWT authentication pipelines.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Mobile App Development</h4>
+                        <p>Building cross-platform iOS and Android mobile solutions leveraging Flutter and Dart with intuitive UI state management.</p>
+                    </div>
+                    <div class="service-modal-card">
+                        <i class="fas fa-brain"></i>
+                        <h4>AI & Automation Solutions</h4>
+                        <p>Implementing smart workflow automations, computer vision classification models, and developer productivity tools.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="articlesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-newspaper"></i> Tech Articles & Engineering Notes</h3>
+                <button class="modal-close-btn" data-close="articlesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="article-modal-item">
+                    <div>
+                        <h4>Optimizing Next.js Applications for Core Web Vitals in 2026</h4>
+                        <p>A breakdown of Server Components, dynamic image loading, and aggressive bundle splitting for sub-second page loads.</p>
+                    </div>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Read</a>
+                </div>
+                <div class="article-modal-item">
+                    <div>
+                        <h4>Edge Computer Vision: Deploying Lightweight CNNs on Low-Cost Hardware</h4>
+                        <p>Practical notes on model quantization, pruning, and inference optimizations for real-time agricultural disease detection.</p>
+                    </div>
+                    <a href="thesis-research.html" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Read</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="testimonialsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-comment-dots"></i> Recommendations & Academic Endorsements</h3>
+                <button class="modal-close-btn" data-close="testimonialsModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="testimonial-modal-item">
+                    <p>"Reyad is a dedicated and proactive developer with sharp problem-solving instincts. His ability to bridge front-end user experience with solid back-end architecture made him an exceptional contributor on university engineering projects."</p>
+                    <div class="testimonial-author">Faculty Member & Project Supervisor</div>
+                    <div class="testimonial-role">Department of CSE, Daffodil International University</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: All Contact Number -->
+    <div class="modal-overlay" id="contactNumbersModal">
+        <div class="modal-content" style="max-width: 480px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-phone-alt"></i> All Contact Numbers</h3>
+                <button class="modal-close-btn" data-close="contactNumbersModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: flex; flex-direction: column; gap: 14px;">
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">Primary Phone Number</div>
+                            <div class="modal-contact-val">+88 01883914087</div>
+                        </div>
+                        <a href="tel:+8801883914087" class="btn" style="padding: 8px 16px; font-size: 13px;"><i class="fas fa-phone"></i> Call</a>
+                    </div>
+
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">WhatsApp Number</div>
+                            <div class="modal-contact-val whatsapp-val">+88 01883914087</div>
+                        </div>
+                        <a href="https://wa.me/8801883914087" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="padding: 8px 16px; font-size: 13px;"><i class="fab fa-whatsapp"></i> Chat</a>
+                    </div>
+
+                    <div class="modal-contact-row">
+                        <div>
+                            <div class="modal-contact-label">Email Inbox</div>
+                            <div class="modal-contact-val email-val">reyadhasan266@gmail.com</div>
+                        </div>
+                        <a href="mailto:reyadhasan266@gmail.com" class="btn btn-secondary" style="padding: 8px 14px; font-size: 13px;"><i class="fas fa-envelope"></i> Email</a>
+                    </div>
+
+                    <div class="modal-contact-row-static">
+                        <div class="modal-contact-meta">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Location:</strong> Block-H, Mirpur-2, Dhaka, Bangladesh</span>
+                        </div>
+                        <div class="modal-contact-meta">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Availability:</strong> Thursday - Friday (Active Support)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Sites -->
+    <div class="modal-overlay" id="sitesModal">
+        <div class="modal-content" style="max-width: 650px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-globe"></i> Sites & Web Applications</h3>
+                <button class="modal-close-btn" data-close="sitesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;">
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Support Customer</h4>
+                        <p class="modal-site-desc">Customer ticketing & inbox platform.</p>
+                        <a href="https://support-customer.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Farm Xpert</h4>
+                        <p class="modal-site-desc">Smart agricultural hub & crop manager.</p>
+                        <a href="https://farm-xpert.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Green Nest</h4>
+                        <p class="modal-site-desc">Eco-commerce plant nursery marketplace.</p>
+                        <a href="https://green-nests.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">Green Thumb</h4>
+                        <p class="modal-site-desc">Plant care schedule & community assistant.</p>
+                        <a href="https://thriving-kelpie-6f62eb.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">My Heros App</h4>
+                        <p class="modal-site-desc">Character explorer & combat stat comparison.</p>
+                        <a href="https://my-heros-app.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                    </div>
+                    <div class="modal-site-card">
+                        <h4 class="modal-site-title">All Projects Gallery</h4>
+                        <p class="modal-site-desc">Full catalog of 12+ projects with filters.</p>
+                        <a href="projects.html" class="btn" style="padding: 6px 14px; font-size: 12px;"><i class="fas fa-layer-group"></i> All Projects &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Links -->
+    <div class="modal-overlay" id="linksModal">
+        <div class="modal-content" style="max-width: 540px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-link"></i> Profiles & Important Links</h3>
+                <button class="modal-close-btn" data-close="linksModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://www.linkedin.com/in/reyad-hossain-evon" target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fab fa-linkedin"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">LinkedIn Profile</span>
+                            <span class="link-sub">linkedin.com/in/reyad-hossain-evon</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://github.com/reyadhossainevon" target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fab fa-github"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">GitHub Repositories</span>
+                            <span class="link-sub">github.com/reyadhossainevon</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://drive.google.com/uc?export=download&id=1GJ0WFHT5re0G3iC9YI7L8KWTaRJhZvTv" download class="special-link">
+                        <div class="link-icon"><i class="fas fa-file-pdf"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Download Resume / CV (PDF)</span>
+                            <span class="link-sub">Google Drive direct download link</span>
+                        </div>
+                        <i class="fas fa-download link-arrow"></i>
+                    </a>
+                    <a href="thesis-research.html" class="special-link">
+                        <div class="link-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Thesis & Research Papers</span>
+                            <span class="link-sub">Undergraduate thesis manuscript & citations</span>
+                        </div>
+                        <i class="fas fa-arrow-right link-arrow"></i>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1_y_coh2H2WsP-bpGArldZ_ySmXoRuuCR?usp=sharing" target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fas fa-university"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">DIU Academic Materials</span>
+                            <span class="link-sub">Semester course notes, slides & codes</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://www.instagram.com/reyad_hasan_evon94/" target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Instagram Profile</span>
+                            <span class="link-sub">@reyad_hasan_evon94</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                    <a href="https://twitter.com/reyad_hasan_evon94" target="_blank" rel="noopener noreferrer" class="special-link">
+                        <div class="link-icon"><i class="fab fa-twitter"></i></div>
+                        <div class="link-info">
+                            <span class="link-title">Twitter (X) Profile</span>
+                            <span class="link-sub">@reyad_hasan_evon94</span>
+                        </div>
+                        <i class="fas fa-external-link-alt link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

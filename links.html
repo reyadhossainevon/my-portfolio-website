@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links | Reyad Hossain</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        (function() {
+            try {
+                if (localStorage.getItem('portfolio-theme') === 'light') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch(e) {}
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html"><span class="logo-accent">R</span>EYAD</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#education">Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="thesis-research.html">Thesis & Research</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#personal">Academic Journey</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark and Light Mode" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Compact 3-Bar Dropdown Menu System -->
+    <div class="top-down-menu" id="topDownMenu">
+        <!-- Mobile Navigation Links (Active on Mobile / Tablet Screens) -->
+        <div class="mobile-nav-group">
+            <div class="menu-group-label"><i class="fas fa-compass"></i> Navigation</div>
+            <ul class="dropdown-4-list" style="margin-bottom: 8px;">
+                <li><a href="index.html#home" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-home"></i></span><span class="d4-text">Home</span></a></li>
+                <li><a href="index.html#about" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-user"></i></span><span class="d4-text">About</span></a></li>
+                <li><a href="index.html#education" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-graduation-cap"></i></span><span class="d4-text">Education</span></a></li>
+                <li><a href="projects.html" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-code"></i></span><span class="d4-text">Projects</span></a></li>
+                <li><a href="thesis-research.html" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-book"></i></span><span class="d4-text">Thesis & Research</span></a></li>
+                <li><a href="index.html#certificates" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-certificate"></i></span><span class="d4-text">Certificates</span></a></li>
+                <li><a href="index.html#personal" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-university"></i></span><span class="d4-text">Academic Journey</span></a></li>
+                <li><a href="index.html#contact" class="dropdown-4-item"><span class="d4-icon"><i class="fas fa-envelope"></i></span><span class="d4-text">Contact</span></a></li>
+            </ul>
+            <div class="menu-group-label"><i class="fas fa-th-large"></i> Quick Pages</div>
+        </div>
+
+        <!-- 4 Standalone Pages -->
+        <ul class="dropdown-4-list">
+            <li>
+                <a href="personal.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-user-graduate"></i></span>
+                    <span class="d4-text">Personal</span>
+                </a>
+            </li>
+            <li>
+                <a href="all-contact-number.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-phone-alt"></i></span>
+                    <span class="d4-text">All Contact Number</span>
+                </a>
+            </li>
+            <li>
+                <a href="sites.html" class="dropdown-4-item">
+                    <span class="d4-icon"><i class="fas fa-globe"></i></span>
+                    <span class="d4-text">Sites</span>
+                </a>
+            </li>
+            <li>
+                <a href="links.html" class="dropdown-4-item active-page">
+                    <span class="d4-icon"><i class="fas fa-link"></i></span>
+                    <span class="d4-text">Links</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header with Heading -->
+    <header class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Links</span>
+            </div>
+            <h1 class="page-title">Links</h1>
+        </div>
+    </header>
+
+    <!-- Content Container (Kept Blank for Reyad to add content later) -->
+    <main class="container" style="padding: 40px 20px 100px 20px; min-height: 50vh;">
+        <!-- ============================================================= -->
+        <!-- REYAD: ADD YOUR LINKS CONTENT HERE (এইখানে আপনার লিংকগুলো বসাবেন) -->
+        <!-- ============================================================= -->
+        
+        <div class="placeholder-content-box">
+                <i class="fas fa-link"></i>
+                <p>This section is ready for you to add your links.</p>
+            </div>
+
+        <!-- ============================================================= -->
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module" src="/js/portfolio-sync.js"></script>
+</body>
+
+</html>
