@@ -882,17 +882,50 @@
                 </div>
                 <form class="contact-form">
                     <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
+                        <input type="text" name="name" placeholder="Your Name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
                     </div>
                     <div class="form-group">
-                        <input type="text" placeholder="Subject" required>
+                        <input type="text" name="subject" placeholder="Subject" required>
                     </div>
+
+                    <!-- Dropdown -->
                     <div class="form-group">
-                        <textarea placeholder="Your Message" rows="6" required></textarea>
+                        <label for="inquiryType" class="form-label">Reason for contacting</label>
+                        <select id="inquiryType" name="inquiry_type" required>
+                            <option value="" disabled selected>-- Select a reason --</option>
+                            <option value="Internship Opportunity">Internship Opportunity</option>
+                            <option value="Job Offer">Job Offer</option>
+                            <option value="Project Collaboration">Project Collaboration</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Other">Other</option>
+                        </select>
                     </div>
+
+                    <!-- Radio buttons -->
+                    <fieldset class="form-group form-fieldset">
+                        <legend class="form-label">Preferred reply method</legend>
+                        <label class="choice-label">
+                            <input type="radio" name="reply_method" value="Email" checked> Email
+                        </label>
+                        <label class="choice-label">
+                            <input type="radio" name="reply_method" value="Phone / WhatsApp"> Phone / WhatsApp
+                        </label>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="form-group">
+                        <label class="choice-label">
+                            <input type="checkbox" name="consent" value="Yes" required> I agree that Reyad may contact me back about this message
+                        </label>
+                    </div>
+
                     <button type="submit" class="btn">Send Message</button>
                 </form>
             </div>
